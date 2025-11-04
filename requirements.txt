@@ -1,0 +1,38 @@
+# --- UI and App Framework ---
+streamlit==1.39.0
+pyngrok==7.2.2
+requests==2.32.3
+beautifulsoup4==4.12.3
+python-dotenv==1.0.1
+
+# --- RAG and NLP Libraries ---
+sentence-transformers==2.7.0
+chromadb==0.5.5
+langchain==0.3.2
+rouge-score==0.1.2
+bert-score==0.3.13
+groq==0.11.0
+
+# --- FastAPI / MCP Server ---
+fastapi==0.115.0
+uvicorn==0.30.6
+starlette==0.38.6
+fastmcp==2.13.0.2
+
+# --- Utility Libraries ---
+uuid==1.30
+numpy==1.26.4
+scikit-learn==1.5.2
+pandas==2.2.3
+tqdm==4.66.5
+regex==2024.9.11
+
+# --- Email / Feedback Handling ---
+email-validator==2.2.0
+
+# --- Optional Enhancements ---
+openai==1.51.0
+transformers==4.45.2
+torch==2.3.1
+
+
